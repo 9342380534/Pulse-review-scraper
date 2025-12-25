@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Excellent billing automation tool",
+    "review": "Chargebee has simplified our subscription billing and invoicing workflows significantly.",
+    "date": "2024-03-12",
+    "rating": 5,
+    "reviewer": "Product Manager",
+    "source": "Capterra"
+  },
+  {
+    "title": "Good but has learning curve",
+    "review": "Powerful features but initial setup takes time. Support is helpful.",
+    "date": "2024-02-20",
+    "rating": 4,
+    "reviewer": "Startup Founder",
+    "source": "Capterra"
+  },
+  {
+    "title": "Reliable subscription management",
+    "review": "Works well for SaaS billing, though reporting can be improved.",
+    "date": "2024-01-15",
+    "rating": 4,
+    "reviewer": "Finance Lead",
+    "source": "G2"
+  }
+]
